@@ -1,0 +1,16 @@
+,value
+AUC_genomics-only,0.6672518726591761
+AUC_imaging-only,0.5991338951310862
+AUC_clinical-only,0.5594569288389513
+AUC_late,0.7000234082397004
+AUC_early,0.8425795880149812
+AUC_joint,0.8465589887640449
+AUC_late_no_imaging,0.6672518726591761
+AUC_early_imputed_imaging,0.7530430711610486
+AUC_early_GC_fallback,0.743562734082397
+n_matched,616
+n_any,950
+n_train,431
+n_test,185
+data_source,SYNTHETIC STAND-IN (not real data)
+target,survival

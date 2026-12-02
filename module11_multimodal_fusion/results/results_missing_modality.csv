@@ -1,0 +1,4 @@
+strategy,full data AUC,no-imaging AUC,how it handles the missing slide,change
+late fusion,0.7,0.667,drops imaging's vote,-0.033
+early fusion,0.843,0.753,imputes the train-mean embedding,-0.09
+"early fusion, G+C fallback model",,0.744,separate model trained without imaging,

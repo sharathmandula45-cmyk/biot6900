@@ -1,0 +1,9 @@
+by,group,n,deaths,AUC,trust,AUC 95% CI (bootstrap)
+subtype,Basal,43,28,0.795,ok,0.64-0.92
+subtype,Her2,25,12,0.923,small (<40) - read with caution,0.80-1.00
+subtype,LumA,78,33,0.825,ok,0.72-0.91
+subtype,LumB,39,16,0.872,small (<40) - read with caution,0.74-0.97
+stage,1,52,18,0.94,ok,0.86-0.99
+stage,2,41,22,0.706,ok,0.53-0.86
+stage,3,45,20,0.85,ok,0.73-0.95
+stage,4,47,29,0.831,ok,0.70-0.94
