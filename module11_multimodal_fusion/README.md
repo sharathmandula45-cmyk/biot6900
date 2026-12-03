@@ -12,12 +12,11 @@
 |---|---|
 | `BIOT6900_Module11_Assignment.ipynb` | Completed notebook (all TODOs filled, executed top to bottom, outputs saved) |
 | `BIOT6900_Module11_Report_SharathMandula.pdf` | 4-page report (Part E) with the scoreboard figure |
-| `figures/scoreboard.png` | Fusion scoreboard (test AUC, six strategies) |
+| `figures/scoreboard.png` | Fusion scoreboard (test AUC, six strategies), saved by the cell after the provided scoreboard cell |
 | `results/module11_results.csv` | Every headline number used in the report |
 | `results/results_split_robustness.csv` | All six strategies re-run on 5 different train/test splits |
 | `results/results_subgroups.csv` | Early-fusion AUC by PAM50 subtype and stage, with bootstrap CIs |
 | `results/results_missing_modality.csv` | No-slide scenario: late (drop) vs early (impute) vs a genomics + clinical fallback model |
-| `report_src.html` | HTML source of the report |
 
 ## Results (synthetic stand-in, seed 7, test n = 185)
 | Strategy | AUC | Mean ± SD, 5 splits |
@@ -30,6 +29,7 @@
 | joint | 0.847 | 0.827 ± 0.023 |
 
 - **Matched cohort:** 616 of 950 patients (65%). All 334 dropped patients lack imaging.
+- **Best model:** early fusion (highest mean AUC over 5 splits), used for the subgroup analysis.
 - **Weakest subgroup:** stage 2 (AUC 0.706, n = 41). Her2 (n = 25) is flagged as too small to trust.
 - **No slide:** late 0.700 → 0.667, early 0.843 → 0.753 (imputed), genomics + clinical fallback 0.744.
 
