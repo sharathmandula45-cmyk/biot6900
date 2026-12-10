@@ -1,0 +1,21 @@
+matching cells in the Census: 1,101,430
+20,000 cells from 10 donors
+HVG flavor: seurat_v3
+cells after QC: 18388 (notebook: 18388)
+broad cell types:
+cell_type_broad
+Epithelial/Tumor    8678
+Other               2976
+T                   2354
+Endothelial         1431
+Macrophage          1189
+Fibroblast          1072
+B                    529
+Monocyte              73
+NK                    50
+DC                    36
+No integration: batch_silhouette 0.095, bio_silhouette -0.015
+Harmony: batch_silhouette -0.082, bio_silhouette 0.006
+(notebook: No integration 0.095 / -0.016; Harmony -0.082 / 0.006)
+saved harmony_umap.png
+versions: scanpy 1.13.0 | harmonypy 2.1.0 | python 3.13.18
