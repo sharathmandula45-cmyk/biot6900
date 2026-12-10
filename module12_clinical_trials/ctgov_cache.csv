@@ -1,0 +1,601 @@
+nct,status,whyStopped,phase,enrollment,sponsor
+NCT06025877,UNKNOWN,,NA,400.0,C2N Diagnostics
+NCT06530277,COMPLETED,,NA,58.0,German Center for Neurodegenerative Diseases (DZNE)
+NCT02667665,COMPLETED,,NA,240.0,"Translational Research Center for Medical Innovation, Kobe, Hyogo, Japan"
+NCT00190021,UNKNOWN,,PHASE3,80.0,Beersheva Mental Health Center
+NCT05406648,COMPLETED,,NA,44.0,Hacettepe University
+NCT06923007,RECRUITING,,NA,74.0,Beijing Municipal Administration of Hospitals
+NCT02761707,COMPLETED,,NA,54.0,University of Pennsylvania
+NCT01297114,COMPLETED,,NA,294.0,Yaakov Stern
+NCT03333252,COMPLETED,,NA,352.0,Weill Medical College of Cornell University
+NCT06534658,RECRUITING,,NA,1000.0,Ruijin Hospital
+NCT00765115,COMPLETED,,PHASE1,27.0,Eli Lilly and Company
+NCT02248116,TERMINATED,,PHASE2;PHASE3,198.0,Boehringer Ingelheim
+NCT05508841,RECRUITING,,NA,42.0,Baycrest
+NCT04052737,COMPLETED,,PHASE2,80.0,"Pharmazz, Inc."
+NCT03387267,TERMINATED,Study terminated due to futility,NA,452.0,Société des Produits Nestlé (SPN)
+NCT07602283,RECRUITING,,EARLY_PHASE1,60.0,Yale University
+NCT00870519,TERMINATED,"Assessment of data shows inadequate brain uptake, suggesting the tracer is inadequate as an imaging biomarker of brain amyloid.",PHASE1,2.0,Institute for Neurodegenerative Disorders
+NCT04360200,RECRUITING,,NA,5000.0,Yamei Tang
+NCT05078944,COMPLETED,,NA,160.0,"Shanghai Institute of Acupuncture, Moxibustion and Meridian"
+NCT07659964,RECRUITING,,NA,40.0,Boston University Charles River Campus
+NCT07272811,RECRUITING,,NA,100.0,IRCCS San Raffaele
+NCT01592552,COMPLETED,,NA,20.0,Sanguine Biosciences
+NCT05413655,RECRUITING,,PHASE2,120.0,Excelsior
+NCT07205978,ACTIVE_NOT_RECRUITING,,NA,1000000.0,Institut Investigacio Sanitaria Pere Virgili
+NCT00500500,TERMINATED,Inability to recruit sufficient number of patients,PHASE2,40.0,Ipsen
+NCT02951598,COMPLETED,,NA,1198.0,Eli Lilly and Company
+NCT04897464,UNKNOWN,,NA,60.0,Braingaze
+NCT00684944,COMPLETED,,PHASE2,111.0,TauRx Therapeutics Ltd
+NCT04748263,COMPLETED,,NA,74.0,Centre Hospitalier Princesse Grace
+NCT01152216,TERMINATED,,PHASE3,672.0,"Medivation, Inc."
+NCT06635252,COMPLETED,,NA,2000.0,Karolinska Institutet
+NCT04549155,COMPLETED,,NA,37.0,Duke University
+NCT01424436,COMPLETED,,PHASE1,19.0,GlaxoSmithKline
+NCT03269149,COMPLETED,,NA,50.0,Emory University
+NCT00086138,COMPLETED,,PHASE2;PHASE3,131.0,Johns Hopkins University
+NCT00715858,UNKNOWN,,PHASE3,21.0,McMaster University
+NCT01309763,COMPLETED,,PHASE1,28.0,Affiris AG
+NCT00018343,COMPLETED,,PHASE2,,US Department of Veterans Affairs
+NCT00053599,COMPLETED,,PHASE3,400.0,National Institute on Aging (NIA)
+NCT01476228,UNKNOWN,,NA,100.0,Hadassah Medical Organization
+NCT03184467,COMPLETED,,PHASE2,96.0,GemVax & Kael
+NCT05607732,ACTIVE_NOT_RECRUITING,,NA,57589.0,Northwestern University
+NCT06489847,ACTIVE_NOT_RECRUITING,,NA,30.0,Stanford University
+NCT05574634,RECRUITING,,NA,200.0,Virginia Polytechnic Institute and State University
+NCT07127133,NOT_YET_RECRUITING,,NA,150.0,HealthPartners Institute
+NCT03090958,COMPLETED,,NA,20.0,"University of North Carolina, Chapel Hill"
+NCT06745934,RECRUITING,,NA,140.0,"University of Alabama, Tuscaloosa"
+NCT06029114,ENROLLING_BY_INVITATION,,NA,450.0,Mayo Clinic
+NCT04123314,RECRUITING,,EARLY_PHASE1,20.0,Johns Hopkins University
+NCT04247347,COMPLETED,,NA,92.0,Case Western Reserve University
+NCT01638949,COMPLETED,,NA,242.0,"University Hospital, Caen"
+NCT06860828,ENROLLING_BY_INVITATION,,NA,350.0,Boston University
+NCT07224607,RECRUITING,,NA,45.0,Cedars-Sinai Medical Center
+NCT07889349,RECRUITING,,PHASE1,60.0,"Beijing Suncadia Pharmaceuticals Co., Ltd"
+NCT03999879,COMPLETED,,NA,37.0,NYU Langone Health
+NCT05265182,COMPLETED,,NA,30.0,Augmented eXperience E-health Laboratory
+NCT07207642,RECRUITING,,NA,120.0,Centre Hospitalier Universitaire de Saint Etienne
+NCT03638323,COMPLETED,,NA,46.0,Groupe Hospitalier de la Rochelle Ré Aunis
+NCT06321380,UNKNOWN,,NA,120.0,"University Hospital, Grenoble"
+NCT07279103,COMPLETED,,NA,24.0,Hacettepe University
+NCT02675270,COMPLETED,,NA,84.0,Georgetown University
+NCT06810960,RECRUITING,,NA,3000.0,Eisai Korea Inc.
+NCT07212062,NOT_YET_RECRUITING,,PHASE2,60.0,Neurology Office of South Florida
+NCT03081546,COMPLETED,,NA,41.0,"University of Colorado, Denver"
+NCT04726527,COMPLETED,,NA,48.0,University of Chicago
+NCT07467460,RECRUITING,,NA,500.0,Neuromed IRCCS
+NCT03112096,COMPLETED,,PHASE1,12.0,Asan Foundation
+NCT02210286,COMPLETED,,NA,17.0,Stanford University
+NCT07402590,COMPLETED,,NA,37.0,Bitbrain
+NCT00862940,COMPLETED,,PHASE4,277.0,H. Lundbeck A/S
+NCT06427668,ACTIVE_NOT_RECRUITING,,PHASE2,24.0,Spinogenix
+NCT01092546,TERMINATED,Changed focus of the program,PHASE3,12.0,GE Healthcare
+NCT05658913,RECRUITING,,NA,100.0,University of Pennsylvania
+NCT01600469,COMPLETED,,PHASE2,86.0,Chang Gung Memorial Hospital
+NCT01322568,COMPLETED,,NA,5764.0,National Institute on Aging (NIA)
+NCT01747213,COMPLETED,,PHASE1,75.0,National Institute on Aging (NIA)
+NCT00608946,COMPLETED,,PHASE2,68.0,"University Hospital, Saarland"
+NCT06965062,RECRUITING,,NA,10.0,Vincent Tay Khwee Soon
+NCT05584241,COMPLETED,,NA,102.0,University of Michigan
+NCT03352024,WITHDRAWN,internal organizational problem and dysfunction of study material,NA,0.0,"University Hospital, Montpellier"
+NCT01780896,UNKNOWN,,NA,50.0,Biomedical Development Corporation
+NCT02836054,UNKNOWN,,NA,30.0,"University Hospital, Grenoble"
+NCT05606341,RECRUITING,,PHASE1,24.0,NYU Langone Health
+NCT01823666,COMPLETED,,NA,250.0,"Dongzhimen Hospital, Beijing"
+NCT03657745,RECRUITING,,NA,2000.0,Alzheimer's Light LLC
+NCT00959803,COMPLETED,,PHASE1,17.0,Pfizer
+NCT03461861,COMPLETED,,PHASE2,26.0,Medical College of Wisconsin
+NCT01980641,COMPLETED,,NA,34.0,University of Malaga
+NCT01802554,COMPLETED,,NA,100.0,"University of California, San Diego"
+NCT04777396,COMPLETED,,PHASE3,1840.0,Novo Nordisk A/S
+NCT00253227,COMPLETED,,PHASE3,387.0,"Johnson & Johnson Pharmaceutical Research & Development, L.L.C."
+NCT06230783,ACTIVE_NOT_RECRUITING,,NA,164.0,"University of Wisconsin, Madison"
+NCT05562583,COMPLETED,,NA,15.0,BrightOutcome
+NCT01447719,COMPLETED,,PHASE3,110.0,Avid Radiopharmaceuticals
+NCT01434667,COMPLETED,,NA,146.0,Brigham and Women's Hospital
+NCT04867616,COMPLETED,,PHASE2,466.0,UCB Biopharma SRL
+NCT07786116,RECRUITING,,NA,215.0,University of Cambridge
+NCT00090116,COMPLETED,,PHASE3,400.0,Forest Laboratories
+NCT05104463,COMPLETED,,PHASE2,64.0,"CuraSen Therapeutics, Inc."
+NCT02648906,UNKNOWN,,PHASE4,128.0,Daewoong Pharmaceutical Co. LTD.
+NCT06448975,UNKNOWN,,NA,30.0,Affiliated Hospital of Jiangnan University
+NCT05444244,COMPLETED,,NA,182.0,"University of Wisconsin, Madison"
+NCT01282619,UNKNOWN,,PHASE2;PHASE3,390.0,"Shandong Luye Pharmaceutical Co., Ltd."
+NCT04520698,COMPLETED,,NA,1322.0,Indiana University
+NCT00375557,WITHDRAWN,,PHASE4,0.0,University of Cincinnati
+NCT03653871,COMPLETED,,NA,75.0,AdventHealth
+NCT02503098,COMPLETED,,NA,3340.0,Recovery Record Research
+NCT02080364,TERMINATED,Not due to safety but due to a lack of efficacy at the 5 mg azeliragon dose.,PHASE3,880.0,vTv Therapeutics
+NCT02564692,ENROLLING_BY_INVITATION,,NA,500000.0,Banner Health
+NCT00812565,COMPLETED,,PHASE2,58.0,Octapharma
+NCT03152630,RECRUITING,,NA,600.0,National Taiwan University Hospital
+NCT05599100,COMPLETED,,NA,16.0,University of Washington
+NCT03732053,COMPLETED,,NA,135.0,Universidad Católica San Antonio de Murcia
+NCT07721701,RECRUITING,,NA,5000.0,University of Erlangen-Nürnberg Medical School
+NCT03113812,COMPLETED,,PHASE1,24.0,Araclon Biotech S.L.
+NCT03035201,COMPLETED,,NA,2262.0,Wake Forest University Health Sciences
+NCT07975253,RECRUITING,,NA,10.0,Germans Trias i Pujol Hospital
+NCT05544201,COMPLETED,,NA,99.0,Chinese University of Hong Kong
+NCT05771428,COMPLETED,,PHASE2,263.0,AbbVie
+NCT02754830,COMPLETED,,PHASE1,72.0,Eli Lilly and Company
+NCT03784183,UNKNOWN,,NA,126.0,University of Roma La Sapienza
+NCT07960329,NOT_YET_RECRUITING,,NA,30.0,Hopitaux de Saint-Maurice
+NCT02878486,COMPLETED,,NA,6.0,University of Kansas Medical Center
+NCT01661673,COMPLETED,,PHASE2,52.0,FORUM Pharmaceuticals Inc
+NCT06121986,COMPLETED,,NA,61.0,Florida State University
+NCT05402566,COMPLETED,,NA,21.0,University of Aarhus
+NCT07781657,RECRUITING,,PHASE2,450.0,Hoffmann-La Roche
+NCT07233512,ENROLLING_BY_INVITATION,,NA,26.0,Centre Hospitalier Universitaire de Liege
+NCT07415629,COMPLETED,,NA,28.0,University Medical Center Groningen
+NCT03510572,COMPLETED,,EARLY_PHASE1,20.0,Asan Medical Center
+NCT04759157,COMPLETED,,NA,84.0,University of Utah
+NCT07140601,RECRUITING,,NA,500.0,Beijing Tiantan Hospital
+NCT03093519,COMPLETED,,PHASE1,21.0,"Kyowa Kirin Co., Ltd."
+NCT04968041,COMPLETED,,NA,10.0,Florida State University
+NCT01504854,COMPLETED,,PHASE2,119.0,Alzheimer's Disease Cooperative Study (ADCS)
+NCT00004845,COMPLETED,,PHASE2;PHASE3,,National Institute on Aging (NIA)
+NCT00315575,COMPLETED,,NA,90.0,National Institute on Aging (NIA)
+NCT01273272,COMPLETED,,PHASE2,50.0,University of Zurich
+NCT02262975,COMPLETED,,NA,532.0,Eisai Korea Inc.
+NCT02921672,COMPLETED,,NA,30.0,University of Kansas Medical Center
+NCT01815112,TERMINATED,Administrative re-organization of the department. Referent physician left the hospital.,NA,60.0,"Centre Hospitalier Universitaire, Amiens"
+NCT05626205,UNKNOWN,,NA,20.0,Istituto Nazionale di Ricovero e Cura per Anziani
+NCT06563895,RECRUITING,,PHASE3,587.0,"Eidos Therapeutics, a BridgeBio company"
+NCT01617577,COMPLETED,,PHASE1;PHASE2,8.0,University of South Florida
+NCT00838877,COMPLETED,,PHASE1,26.0,AstraZeneca
+NCT01862640,COMPLETED,,PHASE3,433.0,"Otsuka Pharmaceutical Development & Commercialization, Inc."
+NCT05361382,ACTIVE_NOT_RECRUITING,,PHASE1,822.0,Tharick Pascoal
+NCT05372159,ACTIVE_NOT_RECRUITING,,NA,1000.0,Vanderbilt University Medical Center
+NCT02612688,COMPLETED,,NA,197692.0,Brown University
+NCT01855360,COMPLETED,,PHASE1;PHASE2,40.0,Brigham and Women's Hospital
+NCT03635879,WITHDRAWN,Study redesign,PHASE1,0.0,Cerecin
+NCT06575218,UNKNOWN,,NA,45.0,Yeditepe University
+NCT07842146,RECRUITING,,NA,60.0,"University Hospital, Akershus"
+NCT05785910,COMPLETED,,NA,14.0,Fondazione Policlinico Universitario Agostino Gemelli IRCCS
+NCT07127510,RECRUITING,,NA,20.0,Florida Atlantic University
+NCT01145482,COMPLETED,,NA,12.0,University of Texas at Austin
+NCT02568540,TERMINATED,Lack of enrollment,NA,155.0,Boston Children's Hospital
+NCT06898424,COMPLETED,,NA,60.0,"Prof. Lutfu Hanoglu, MD"
+NCT06217146,TERMINATED,Part I: Open-label was completed.,NA,24.0,M. H MediCane Ltd.
+NCT06600880,NOT_YET_RECRUITING,,PHASE1,6.0,Grace McIlvain
+NCT01143350,TERMINATED,,NA,300.0,Centre Hospitalier Universitaire de Nice
+NCT07680660,NOT_YET_RECRUITING,,NA,216.0,Shanghai Ninth People's Hospital Affiliated to Shanghai Jiao Tong University
+NCT02409082,COMPLETED,,NA,400.0,Sahlgrenska University Hospital
+NCT05395624,RECRUITING,,PHASE1;PHASE2,65.0,"Ashvattha Therapeutics, Inc."
+NCT07417540,COMPLETED,,NA,190.0,NEUROPHET
+NCT00495820,COMPLETED,,PHASE4,60.0,VA Office of Research and Development
+NCT07064382,NOT_YET_RECRUITING,,NA,60.0,Hong Kong University of Science and Technology
+NCT04769024,COMPLETED,,NA,56.0,Hospices Civils de Lyon
+NCT05673759,TERMINATED,The sponsor stopped funding the study.,NA,148.0,Boston University
+NCT01656525,COMPLETED,,PHASE1,28.0,Chugai Pharmaceutical
+NCT00056225,COMPLETED,,PHASE3,340.0,National Institute on Aging (NIA)
+NCT06723015,ENROLLING_BY_INVITATION,,PHASE2,135.0,Mayo Clinic
+NCT07673263,NOT_YET_RECRUITING,,NA,38.0,Ziauddin University
+NCT04629547,RECRUITING,,PHASE2,120.0,University of Minnesota
+NCT06622135,TERMINATED,Lack of Funding,NA,16.0,Insight Research Institute
+NCT04325204,COMPLETED,,NA,54.0,Emory University
+NCT04505735,TERMINATED,Issues with local production of 11-cPiB radiotracer,NA,25.0,"University of Colorado, Denver"
+NCT01950091,COMPLETED,,NA,606.0,"Oregon Center for Applied Science, Inc."
+NCT00403520,COMPLETED,,PHASE4,240.0,Eisai Inc.
+NCT06474013,UNKNOWN,,NA,15.0,Korea University Anam Hospital
+NCT07766174,RECRUITING,,NA,50.0,University of Utah
+NCT01420315,COMPLETED,,NA,502.0,Saglik Bilimleri Universitesi Gulhane Tip Fakultesi
+NCT00479349,COMPLETED,,PHASE1,32.0,Wyeth is now a wholly owned subsidiary of Pfizer
+NCT04871074,COMPLETED,,PHASE2,100.0,"University of Wisconsin, Madison"
+NCT06824142,RECRUITING,,NA,20.0,Assistance Publique - Hôpitaux de Paris
+NCT03900273,COMPLETED,,NA,362.0,New York State Psychiatric Institute
+NCT00420420,COMPLETED,,PHASE2,144.0,Merck Sharp & Dohme LLC
+NCT07573982,RECRUITING,,NA,15.0,Stanford University
+NCT07512362,RECRUITING,,PHASE2,10.0,Bernard (Barry) Baumel
+NCT05844488,COMPLETED,,NA,26.0,Indiana University
+NCT00291161,COMPLETED,,NA,994.0,VA Office of Research and Development
+NCT01908010,COMPLETED,,PHASE1,20.0,AbbVie
+NCT01827982,COMPLETED,,PHASE1,56.0,"Janssen Research & Development, LLC"
+NCT04482179,COMPLETED,,PHASE1,23.0,University of Pennsylvania
+NCT04812769,WITHDRAWN,Principal Investigator is taking a leave of absence. Study terminated.,NA,0.0,Yale University
+NCT02899091,UNKNOWN,,PHASE1;PHASE2,24.0,"CHABiotech CO., Ltd"
+NCT00988624,COMPLETED,,PHASE1,20.0,Pfizer
+NCT04931459,COMPLETED,,PHASE1,65.0,Acumen Pharmaceuticals
+NCT01351142,COMPLETED,,NA,133.0,Poitiers University Hospital
+NCT01421420,UNKNOWN,,NA,900.0,University of Arizona
+NCT02247180,UNKNOWN,,NA,14.0,University of Rostock
+NCT04271046,COMPLETED,,NA,67.0,Kaiser Permanente
+NCT05811442,COMPLETED,,PHASE2,68.0,Beijing Joekai Biotechnology LLC
+NCT00089882,COMPLETED,,NA,360.0,National Institute on Aging (NIA)
+NCT02063269,TERMINATED,The study drug could not be reliably supplied and can no longer be prescribed; the study was terminated early with 33 participants completed.,NA,57.0,Seoul National University Hospital
+NCT04294888,TERMINATED,The study principle investigator left the institution.,NA,4.0,Massachusetts General Hospital
+NCT04560088,COMPLETED,,NA,55.0,University of Rochester
+NCT07580703,RECRUITING,,PHASE1,18.0,Eli Radiopharma
+NCT03927040,COMPLETED,,NA,7.0,"NeuroEM Therapeutics, Inc."
+NCT07532590,RECRUITING,,NA,185.0,Casa di Cura Dott. Pederzoli
+NCT05929924,COMPLETED,,NA,39.0,Augusta University
+NCT05296980,UNKNOWN,,NA,400.0,University of Coimbra
+NCT07089303,RECRUITING,,NA,750.0,Chinese PLA General Hospital
+NCT04902703,RECRUITING,,PHASE2,42.0,"University of Colorado, Denver"
+NCT01741194,COMPLETED,,PHASE2;PHASE3,418.0,Cerecin
+NCT01409694,COMPLETED,,PHASE3,90.0,"University Hospital, Angers"
+NCT03778151,COMPLETED,,NA,50.0,I.R.C.C.S. Fondazione Santa Lucia
+NCT06995573,RECRUITING,,PHASE1;PHASE2,90.0,NSC-Therapeutics
+NCT05545657,UNKNOWN,,NA,500.0,The Affiliated Nanjing Drum Tower Hospital of Nanjing University Medical School
+NCT01931566,TERMINATED,Lack of efficacy of the drug; no safety concern,PHASE3,3494.0,Takeda
+NCT04575337,RECRUITING,,NA,6000.0,Capital Medical University
+NCT01962753,COMPLETED,,NA,92.0,"University Hospital, Tours"
+NCT02167256,COMPLETED,,PHASE2,159.0,Yale University
+NCT02434666,COMPLETED,,PHASE2,21.0,"Chase Pharmaceuticals Corporation, an affiliate of Allergan plc"
+NCT05460494,COMPLETED,,NA,96.0,Northwell Health
+NCT02711683,COMPLETED,,NA,92.0,First Affiliated Hospital Xi'an Jiaotong University
+NCT04994483,COMPLETED,,PHASE3,804.0,"Cassava Sciences, Inc."
+NCT04571502,TERMINATED,low enrollment,NA,42.0,Florida International University
+NCT03959553,WITHDRAWN,The study was stopped due to protocol amendment and project name change.,PHASE2,0.0,GemVax & Kael
+NCT03417986,COMPLETED,,PHASE2,20.0,Immungenetics AG
+NCT05570370,UNKNOWN,,NA,120.0,Swiss Federal Institute of Technology
+NCT02006641,COMPLETED,,PHASE3,858.0,H. Lundbeck A/S
+NCT05097131,TERMINATED,"As a result of the national policy for coverage, it is expected there will be limited aducanumab-avwa prescription and usage in routine clinical practice making the study not feasible for enrollment.",NA,29.0,Biogen
+NCT01677572,TERMINATED,Study was discontinued based on futility analysis conducted on Phase 3 trials (NCT02477800 and NCT02484547) and not based on safety concerns.,PHASE1,197.0,Biogen
+NCT06511570,COMPLETED,,PHASE1,28.0,Acumen Pharmaceuticals
+NCT04002583,ACTIVE_NOT_RECRUITING,,NA,20.0,Mayo Clinic
+NCT03810794,RECRUITING,,NA,180.0,"Jian Pei,MD"
+NCT02840045,UNKNOWN,,NA,30.0,Centre Hospitalier Universitaire de Besancon
+NCT01734395,COMPLETED,,NA,1882.0,"Janssen Korea, Ltd., Korea"
+NCT00991419,COMPLETED,,PHASE2,25.0,AstraZeneca
+NCT03320512,COMPLETED,,NA,246.0,"University of North Carolina, Chapel Hill"
+NCT05114499,UNKNOWN,,NA,150.0,First Affiliated Hospital Xi'an Jiaotong University
+NCT00208819,COMPLETED,,PHASE4,50.0,Emory University
+NCT01148498,COMPLETED,,PHASE2,55.0,Eli Lilly and Company
+NCT04108429,COMPLETED,,NA,117.0,Northwestern University
+NCT05397639,ACTIVE_NOT_RECRUITING,,PHASE3,375.0,Suven Life Sciences Limited
+NCT01231971,COMPLETED,,NA,1182.0,University of Southern California
+NCT04981587,COMPLETED,,NA,64.0,University of Jaén
+NCT06785857,COMPLETED,,NA,60.0,Yuanjiao Yan
+NCT01859767,COMPLETED,,PHASE1,6.0,Molecular NeuroImaging
+NCT04939792,COMPLETED,,EARLY_PHASE1,165.0,Louisiana State University Health Sciences Center Shreveport
+NCT06717971,COMPLETED,,NA,232.0,Aoyu Li
+NCT06335836,RECRUITING,,NA,209.0,The First Affiliated Hospital with Nanjing Medical University
+NCT04903171,COMPLETED,,NA,130.0,RIVAGES
+NCT00948909,COMPLETED,,PHASE2,274.0,"AbbVie (prior sponsor, Abbott)"
+NCT00488007,COMPLETED,,NA,51.0,Hospices Civils de Lyon
+NCT05462106,RECRUITING,,PHASE1;PHASE2,304.0,AC Immune SA
+NCT07862244,NOT_YET_RECRUITING,,NA,80.0,Medical Research Council Cognition and Brain Sciences Unit
+NCT05004987,RECRUITING,,PHASE4,60.0,NYU Langone Health
+NCT03676881,UNKNOWN,,NA,36.0,Bruyère Health Research Institute.
+NCT01029132,COMPLETED,,NA,66.0,Samsung Medical Center
+NCT03316898,WITHDRAWN,Business decision to stop the study.,PHASE1,0.0,Allergan
+NCT02832921,UNKNOWN,,NA,200.0,Sheba Medical Center
+NCT03846232,COMPLETED,,NA,60.0,"Barcelonabeta Brain Research Center, Pasqual Maragall Foundation"
+NCT00291421,COMPLETED,,NA,2360.0,"Janssen Pharmaceutica N.V., Belgium"
+NCT06649929,ENROLLING_BY_INVITATION,,PHASE2,80.0,University of Utah
+NCT07332377,COMPLETED,,NA,20.0,Virginia Commonwealth University
+NCT04868201,UNKNOWN,,NA,230.0,Universidade Federal do Rio de Janeiro
+NCT07102212,SUSPENDED,pending amendment,NA,120.0,Ohio State University Comprehensive Cancer Center
+NCT04064164,COMPLETED,,NA,25.0,University of Kansas Medical Center
+NCT01548053,COMPLETED,,NA,55.0,Queen's University
+NCT07695701,RECRUITING,,PHASE4,150.0,"Eidos Therapeutics, a BridgeBio company"
+NCT07328386,RECRUITING,,NA,114.0,Hong Joonpio
+NCT04104373,COMPLETED,,NA,522.0,Ontario Neurodegeneration Disease Research Initiative
+NCT06584656,COMPLETED,,NA,20.0,Universidad de Granada
+NCT03809351,RECRUITING,,PHASE1,160.0,University of Alabama at Birmingham
+NCT02626377,TERMINATED,inclusions problems,NA,186.0,Centre Hospitalier Universitaire de Besancon
+NCT02550665,COMPLETED,,PHASE3,176.0,Asan Medical Center
+NCT04871698,UNKNOWN,,NA,140.0,National Institute on Aging (NIA)
+NCT05021211,COMPLETED,,NA,60.0,University of Kansas Medical Center
+NCT05172687,COMPLETED,,NA,336460.0,Columbia University
+NCT05627687,COMPLETED,,PHASE1;PHASE2,38.0,Arizona State University
+NCT00586430,COMPLETED,,NA,36.0,Mayo Clinic
+NCT03946930,RECRUITING,,NA,500.0,Chinese University of Hong Kong
+NCT03697759,COMPLETED,,NA,51.0,University of Southern Denmark
+NCT01129596,COMPLETED,,NA,10238.0,"Eisai Co., Ltd."
+NCT00912288,TERMINATED,See termination reason in detailed description.,PHASE3,86.0,Pfizer
+NCT03706261,COMPLETED,,PHASE1,145.0,Adam Brickman
+NCT03008161,COMPLETED,,PHASE1,83.0,"Proclara Biosciences, Inc."
+NCT00912886,COMPLETED,,NA,90.0,Assistance Publique - Hôpitaux de Paris
+NCT03030586,COMPLETED,,NA,821.0,Amoneta Diagnostics SAS
+NCT01188070,COMPLETED,,NA,354.0,Emory University
+NCT06894953,NOT_YET_RECRUITING,,NA,40.0,University of Strathclyde
+NCT03378037,UNKNOWN,,NA,76.0,China Medical University Hospital
+NCT04524351,COMPLETED,,PHASE1;PHASE2,75.0,Annovis Bio Inc.
+NCT03884946,COMPLETED,,NA,226.0,"Friends Research Institute, Inc."
+NCT06644573,NOT_YET_RECRUITING,,PHASE1,100.0,Nyree Penn
+NCT01849042,UNKNOWN,,PHASE4,188.0,Konkuk University Medical Center
+NCT07340983,RECRUITING,,NA,68.0,National Cheng-Kung University Hospital
+NCT02244541,COMPLETED,,PHASE2,32.0,Anavex Life Sciences Corp.
+NCT04335994,RECRUITING,,NA,200.0,Sunnybrook Health Sciences Centre
+NCT05026866,ACTIVE_NOT_RECRUITING,,PHASE3,2996.0,Eli Lilly and Company
+NCT02187627,COMPLETED,,PHASE1,52.0,Hoffmann-La Roche
+NCT06680154,COMPLETED,,NA,30.0,The National Brain Mapping Laboratory (NBML)
+NCT04021888,UNKNOWN,,NA,60.0,Dokuz Eylul University
+NCT03919669,COMPLETED,,PHASE2,27.0,"University of Wisconsin, Madison"
+NCT02278354,COMPLETED,,PHASE1,35.0,Avid Radiopharmaceuticals
+NCT07058129,NOT_YET_RECRUITING,,NA,814.0,Beijing Tiantan Hospital
+NCT01047579,COMPLETED,,PHASE4,51.0,Novartis Pharmaceuticals
+NCT01343966,COMPLETED,,PHASE2,448.0,"Genentech, Inc."
+NCT04983368,COMPLETED,,PHASE1;PHASE2,107.0,Actinogen Medical
+NCT01687153,COMPLETED,,NA,289.0,University of Southern California
+NCT01428453,COMPLETED,,PHASE2,124.0,GlaxoSmithKline
+NCT06199037,TERMINATED,"Based on the adjustment of the sponsor's R\&D strategy, it is decided to terminate this study in advance.",PHASE2,46.0,"Shanghai Hengrui Pharmaceutical Co., Ltd."
+NCT06247345,TERMINATED,Study discontinued due to sponsor transition and strategic decision not to continue the protocol.,PHASE1,42.0,"Alzheimer's Disease Expert Lab (ADEL), Inc."
+NCT02503501,TERMINATED,Study will not have power to show a difference between groups.,PHASE2,49.0,HealthPartners Institute
+NCT06982170,COMPLETED,,NA,50.0,Hong Kong University of Science and Technology
+NCT05866094,COMPLETED,,NA,139.0,Bournemouth University
+NCT06833645,RECRUITING,,NA,280.0,Sichuan Provincial People's Hospital
+NCT04277767,UNKNOWN,,NA,60.0,"Zhongshan Ophthalmic Center, Sun Yat-sen University"
+NCT03056729,COMPLETED,,PHASE1,46.0,Biogen
+NCT00093951,COMPLETED,,PHASE2,280.0,Saegis Pharmaceuticals
+NCT07669272,NOT_YET_RECRUITING,,NA,59.0,"Southwest Hospital, China"
+NCT03841539,COMPLETED,,NA,209.0,University of Kansas Medical Center
+NCT01209156,COMPLETED,,PHASE1,11.0,Institute for Neurodegenerative Disorders
+NCT02114372,COMPLETED,,NA,1136.0,"Janssen Research & Development, LLC"
+NCT05016219,ACTIVE_NOT_RECRUITING,,NA,120.0,Icahn School of Medicine at Mount Sinai
+NCT00824967,TERMINATED,,NA,306.0,Centre Hospitalier Universitaire de Nice
+NCT05077631,COMPLETED,,PHASE1,56.0,AlzeCure Pharma
+NCT05421728,ACTIVE_NOT_RECRUITING,,NA,516.0,"University of Colorado, Denver"
+NCT05482867,COMPLETED,,NA,46.0,"MindImmune Therapeutics, Inc."
+NCT06885567,NOT_YET_RECRUITING,,PHASE2,90.0,BeyondBio Inc.
+NCT03016702,COMPLETED,,NA,29.0,Duke University
+NCT07612150,NOT_YET_RECRUITING,,PHASE2,210.0,"Merry Life Biomedical Co., Ltd."
+NCT06934720,ACTIVE_NOT_RECRUITING,,PHASE1;PHASE2,100.0,Hong Kong University of Science and Technology
+NCT01550718,COMPLETED,,NA,152.0,University of Washington
+NCT07836491,NOT_YET_RECRUITING,,NA,80.0,University of Missouri-Columbia
+NCT02792179,COMPLETED,,PHASE1,4.0,Hoffmann-La Roche
+NCT03274817,TERMINATED,Insufficient Enrollment,PHASE1,5.0,NYU Langone Health
+NCT03687710,ENROLLING_BY_INVITATION,,NA,452.0,Weill Medical College of Cornell University
+NCT00368459,COMPLETED,,PHASE2,42.0,Stanford University
+NCT04882735,WITHDRAWN,Sponsor's decision to cancel study,PHASE3,0.0,"Eidos Therapeutics, a BridgeBio company"
+NCT07214974,NOT_YET_RECRUITING,,EARLY_PHASE1,600.0,"Noah Tech, Corp."
+NCT05139290,WITHDRAWN,"No participants were enrolled in the clinical trial portion. The community-engaged nature of the project required more time than anticipated, and funding was insufficient to support the implementation of the proposed intervention.",NA,0.0,Emory University
+NCT03667924,COMPLETED,,NA,44.0,University of Minnesota
+NCT00103649,COMPLETED,,PHASE3,1306.0,Sanofi
+NCT02176226,COMPLETED,,NA,105.0,Northwestern University
+NCT05161715,COMPLETED,,PHASE2,13.0,NewAmsterdam Pharma
+NCT07252440,RECRUITING,,PHASE2,180.0,"Shanghai Auzone Biological Technology Co., Ltd."
+NCT04481568,COMPLETED,,NA,158.0,Northwell Health
+NCT00178568,COMPLETED,,NA,60.0,Kathy Kennedy
+NCT01780974,COMPLETED,,PHASE1;PHASE2,42.0,Oregon Health and Science University
+NCT02778438,COMPLETED,,NA,30.0,"Quintiles, Inc."
+NCT03342326,TERMINATED,failure to recruit,NA,58.0,Centre Hospitalier Universitaire de Saint Etienne
+NCT07803055,RECRUITING,,NA,48.0,Fondazione Policlinico Universitario Agostino Gemelli IRCCS
+NCT00726115,COMPLETED,,PHASE1,56.0,Wyeth is now a wholly owned subsidiary of Pfizer
+NCT03286608,COMPLETED,,NA,1329.0,Jean-François Dartigues
+NCT05318976,COMPLETED,,PHASE2,207.0,"Inmune Bio, Inc."
+NCT02323217,COMPLETED,,EARLY_PHASE1,20.0,Imperial College London
+NCT05094817,COMPLETED,,NA,78.0,Women's College Hospital
+NCT04731311,COMPLETED,,NA,4.0,Bright Cloud International Corp
+NCT02769234,COMPLETED,,NA,75.0,"Neuronetrix, Inc."
+NCT06677632,UNKNOWN,,NA,14.0,Fondazione Policlinico Universitario Agostino Gemelli IRCCS
+NCT06061406,COMPLETED,,NA,100.0,Wuerzburg University Hospital
+NCT06756828,NOT_YET_RECRUITING,,NA,40.0,"Saint Vincent's Hospital, Korea"
+NCT07833267,NOT_YET_RECRUITING,,NA,3000.0,"Xuanwu Hospital, Beijing"
+NCT05352763,TERMINATED,Sponsor Decision,PHASE2,90.0,"Cassava Sciences, Inc."
+NCT00488670,TERMINATED,Dr. Rabheru left VCH last year and the study was cancelled according to his research coordinator.,PHASE3,50.0,University of British Columbia
+NCT07509125,RECRUITING,,NA,300.0,Universitaire Ziekenhuizen KU Leuven
+NCT04817891,COMPLETED,,NA,15.0,University of Michigan
+NCT06298474,RECRUITING,,NA,120.0,Hopeful Aging
+NCT00675623,COMPLETED,,PHASE3,598.0,"Medivation, Inc."
+NCT05795634,RECRUITING,,NA,240.0,Johns Hopkins University
+NCT00205621,SUSPENDED,,PHASE1,50.0,"Amsterdam UMC, location VUmc"
+NCT01498263,COMPLETED,,NA,682.0,National Human Genome Research Institute (NHGRI)
+NCT05729334,COMPLETED,,NA,65.0,Skilled Skin S.L.
+NCT04599764,COMPLETED,,NA,60.0,Anhui Medical University
+NCT01478633,COMPLETED,,PHASE4,102.0,Janssen Pharmaceutical K.K.
+NCT05672732,UNKNOWN,,NA,500.0,Power Life Sciences Inc.
+NCT02623764,UNKNOWN,,NA,218.0,Landspitali University Hospital
+NCT01481558,COMPLETED,,PHASE2,40.0,University of Sao Paulo
+NCT07222878,COMPLETED,,PHASE1,8.0,"NeuroPro Therapeutics, Inc."
+NCT03038035,UNKNOWN,,PHASE2,150.0,"National University Hospital, Singapore"
+NCT01238458,UNKNOWN,,PHASE2,150.0,Chang Gung Memorial Hospital
+NCT04040348,COMPLETED,,PHASE1,6.0,Bernard (Barry) Baumel
+NCT05015478,COMPLETED,,NA,52.0,Icahn School of Medicine at Mount Sinai
+NCT05473325,UNKNOWN,,NA,2000.0,Willows Health
+NCT02697721,COMPLETED,,NA,60.0,Florida State University
+NCT05527587,UNKNOWN,,NA,20.0,University of Calgary
+NCT06116084,UNKNOWN,,NA,100.0,"Central Hospital, Nancy, France"
+NCT00105547,COMPLETED,,PHASE3,1600.0,Myrexis Inc.
+NCT06285240,COMPLETED,,PHASE1,28.0,Merck Sharp & Dohme LLC
+NCT01463384,COMPLETED,,PHASE2,13.0,Huntington Medical Research Institutes
+NCT03817684,COMPLETED,,PHASE2,255.0,Tetra Discovery Partners
+NCT06953167,RECRUITING,,NA,600.0,Imperial College London
+NCT00355498,COMPLETED,,NA,170.0,"University of California, Los Angeles"
+NCT07978152,COMPLETED,,NA,45.0,Medipol University
+NCT03399591,UNKNOWN,,NA,100.0,"University Hospital, Strasbourg, France"
+NCT02726906,COMPLETED,,NA,66.0,University of Southern California
+NCT07432997,COMPLETED,,PHASE1;PHASE2,31.0,Applied Cognition
+NCT05322343,RECRUITING,,NA,2050.0,"University Hospital, Bordeaux"
+NCT04121208,TERMINATED,Delayed due to COVID19. Study drug expired before could be used.,PHASE1,2.0,University of Oxford
+NCT00009191,COMPLETED,,PHASE4,,Johns Hopkins University
+NCT03472482,UNKNOWN,,NA,85.0,Universitaire Ziekenhuizen KU Leuven
+NCT05817643,UNKNOWN,,PHASE1,12.0,Allyx Therapeutics
+NCT07237958,COMPLETED,,NA,40.0,Umeå University
+NCT06850597,RECRUITING,,PHASE2,30.0,Medical University of Lodz
+NCT06484426,COMPLETED,,NA,46.0,LuMind IDSC Foundation
+NCT05460143,RECRUITING,,NA,200.0,University of Cambridge
+NCT03384043,COMPLETED,,NA,52.0,Baylor University
+NCT00795418,COMPLETED,,PHASE2,31.0,Novartis
+NCT00299676,COMPLETED,,NA,61.0,Janssen-Cilag Pty Ltd
+NCT03734289,COMPLETED,,NA,88.0,University of Alabama at Birmingham
+NCT01438060,COMPLETED,,PHASE3,232.0,"Otsuka Pharmaceutical Development & Commercialization, Inc."
+NCT00531804,COMPLETED,,PHASE1,60.0,Hoffmann-La Roche
+NCT06120049,RECRUITING,,PHASE2;PHASE3,113.0,prof. dr. Koen Van Laere
+NCT07093684,ACTIVE_NOT_RECRUITING,,NA,200000.0,Karolinska Institutet
+NCT03548584,COMPLETED,,PHASE3,345.0,"Otsuka Pharmaceutical Development & Commercialization, Inc."
+NCT01436552,UNKNOWN,,NA,392.0,Centre Hospitalier Esquirol
+NCT07979647,RECRUITING,,NA,150.0,University of Valencia
+NCT01397578,COMPLETED,,PHASE2,91.0,"Genentech, Inc."
+NCT06711952,RECRUITING,,NA,300.0,Ludwig-Maximilians - University of Munich
+NCT07841808,NOT_YET_RECRUITING,,NA,30.0,"Sinaptica Therapeutics, Inc."
+NCT03688126,COMPLETED,,NA,2000.0,Wake Forest University Health Sciences
+NCT06367426,UNKNOWN,,PHASE1,100.0,Pharmacobio
+NCT06750432,ACTIVE_NOT_RECRUITING,,PHASE1,144.0,"ProMis Neurosciences, Inc"
+NCT07380204,RECRUITING,,NA,48.0,Universitaire Ziekenhuizen KU Leuven
+NCT07251738,NOT_YET_RECRUITING,,NA,66.0,Universidad Rey Juan Carlos
+NCT01042314,COMPLETED,,PHASE1,18.0,Bristol-Myers Squibb
+NCT01303744,COMPLETED,,PHASE2,96.0,CERESPIR
+NCT06477484,COMPLETED,,NA,180.0,Peking University First Hospital
+NCT00281749,COMPLETED,,PHASE1,,Maimonides Medical Center
+NCT03656107,TERMINATED,Covid-19 pandemic,NA,56.0,University of Leicester
+NCT04809961,WITHDRAWN,Recruitment,NA,0.0,University of Southampton
+NCT01953705,UNKNOWN,,PHASE2,102.0,Oregon Health and Science University
+NCT07346794,NOT_YET_RECRUITING,,NA,400.0,Second Affiliated Hospital of Nanchang University
+NCT01312363,COMPLETED,,NA,300.0,Seoul National University Hospital
+NCT03954899,RECRUITING,,NA,230.0,Natalie Denburg
+NCT06194799,ENROLLING_BY_INVITATION,,PHASE3,752.0,ACADIA Pharmaceuticals Inc.
+NCT02236663,COMPLETED,,NA,649.0,Johns Hopkins University
+NCT00736775,COMPLETED,,PHASE1,56.0,"Genentech, Inc."
+NCT04027712,UNKNOWN,,NA,120.0,University of Athens
+NCT01095744,COMPLETED,,NA,60.0,"Institut National de la Santé Et de la Recherche Médicale, France"
+NCT06492109,RECRUITING,,NA,60.0,First Affiliated Hospital of Zhejiang University
+NCT02792257,COMPLETED,,PHASE2,84.0,Johns Hopkins University
+NCT07191028,NOT_YET_RECRUITING,,PHASE3,350.0,Moleac Pte Ltd.
+NCT03030365,UNKNOWN,,NA,30.0,Assuta Medical Center
+NCT04150198,RECRUITING,,NA,45.0,"Institut National de la Santé Et de la Recherche Médicale, France"
+NCT00178165,COMPLETED,,NA,1200.0,University of Pittsburgh
+NCT05916664,COMPLETED,,NA,495.0,Kinto
+NCT01893398,COMPLETED,,NA,60.0,Fondazione Don Carlo Gnocchi ETS
+NCT03389698,COMPLETED,,NA,27.0,NYU Langone Health
+NCT07286812,NOT_YET_RECRUITING,,NA,1000.0,First Hospital of China Medical University
+NCT02719834,COMPLETED,,NA,4.0,University of Florida
+NCT01409564,COMPLETED,,PHASE4,46.0,Seoul National University Hospital
+NCT03610698,COMPLETED,,NA,386.0,Northwestern University
+NCT05107882,COMPLETED,,NA,466.0,Optina Diagnostics Inc.
+NCT05516342,COMPLETED,,NA,182.0,Hopeful Aging
+NCT01362686,TERMINATED,Low study accrual caused the study to be ended early.,NA,200.0,Indiana University
+NCT07425769,ACTIVE_NOT_RECRUITING,,NA,40.0,University of Kansas Medical Center
+NCT02460783,COMPLETED,,NA,129.0,National Institute on Aging (NIA)
+NCT02362880,TERMINATED,"On 15 January 2019, the sponsor decided to stop the study prematurely due to lack of patient recruitment because of supply problems with 18 F-Florbetaben.",NA,32.0,Judit Pich Martínez
+NCT01715350,COMPLETED,,PHASE2,151.0,VTBIO Co. LTD
+NCT01662882,COMPLETED,,PHASE2;PHASE3,48.0,Avid Radiopharmaceuticals
+NCT07602582,RECRUITING,,PHASE3,550.0,Eli Lilly and Company
+NCT05378659,UNKNOWN,,NA,120.0,University of Tennessee Graduate School of Medicine
+NCT06254469,RECRUITING,,PHASE3,230.0,"CereMark Pharma, LLC"
+NCT03418688,COMPLETED,,PHASE1,33.0,Cortexyme Inc.
+NCT03224988,COMPLETED,,NA,30.0,Duke University
+NCT03807388,UNKNOWN,,NA,140.0,Instituto de Investigacion Sanitaria INCLIVA
+NCT07388186,COMPLETED,,NA,43.0,University of Salamanca
+NCT00657813,TERMINATED,Data did not evidence \[123I\]MNI-330 as a useful tool in the detection of AD.,PHASE1,3.0,Institute for Neurodegenerative Disorders
+NCT07265323,RECRUITING,,NA,8.0,Pennington Biomedical Research Center
+NCT05697380,COMPLETED,,NA,8.0,University of Chicago
+NCT06140342,UNKNOWN,,NA,20.0,Autotune Me LLC
+NCT01702480,COMPLETED,,PHASE1,116.0,GlaxoSmithKline
+NCT03890861,UNKNOWN,,NA,125.0,Pennington Biomedical Research Center
+NCT07579884,RECRUITING,,PHASE2,360.0,"Risen (Suzhou) Pharma Tech Co., Ltd."
+NCT05667935,NOT_YET_RECRUITING,,NA,2000.0,Ruijin Hospital
+NCT01129115,COMPLETED,,EARLY_PHASE1,101.0,"Jeff Burns, MD"
+NCT07094516,ACTIVE_NOT_RECRUITING,,PHASE2,96.0,Novartis Pharmaceuticals
+NCT04396015,COMPLETED,,NA,20.0,University of Alberta
+NCT07279740,RECRUITING,,PHASE2,12.0,Sunnybrook Health Sciences Centre
+NCT07401849,NOT_YET_RECRUITING,,NA,1000.0,Imperial College London
+NCT05122598,UNKNOWN,,PHASE2,200.0,Evon Medics LLC
+NCT01689233,COMPLETED,,PHASE3,800.0,TauRx Therapeutics Ltd
+NCT00088387,COMPLETED,,PHASE2,35.0,National Institute of Neurological Disorders and Stroke (NINDS)
+NCT02795052,RECRUITING,,NA,500.0,MD Stem Cells
+NCT07599670,RECRUITING,,PHASE1;PHASE2,210.0,AbbVie
+NCT00142805,COMPLETED,,PHASE2,152.0,Cerecin
+NCT04442594,COMPLETED,,NA,27.0,Centre Hospitalier Universitaire de Nice
+NCT04263194,UNKNOWN,,NA,60.0,IRCCS Centro San Giovanni di Dio Fatebenefratelli
+NCT04770220,COMPLETED,,PHASE3,325.0,Alzheon Inc.
+NCT02221661,COMPLETED,,NA,606.0,Diaxonhit
+NCT02646982,COMPLETED,,PHASE2,77.0,Emory University
+NCT06673069,TERMINATED,Sponsor decision to terminate study early. Decision not based on safety concerns.,PHASE1,1.0,"Ionis Pharmaceuticals, Inc."
+NCT06978946,NOT_YET_RECRUITING,,NA,85.0,RenJi Hospital
+NCT01000870,TERMINATED,Results did not show reason to continue with study,EARLY_PHASE1,6.0,Institute for Neurodegenerative Disorders
+NCT06761066,ENROLLING_BY_INVITATION,,NA,60.0,NVP Healthcare
+NCT06978166,COMPLETED,,NA,773.0,Washington University School of Medicine
+NCT01876823,COMPLETED,,PHASE2;PHASE3,60.0,New York State Psychiatric Institute
+NCT03710642,COMPLETED,,PHASE2,35.0,Alzheimer's Disease Cooperative Study (ADCS)
+NCT03683394,COMPLETED,,NA,172.0,Kaiser Permanente
+NCT02249468,TERMINATED,Stop the study for futility based on recommendation from Independent Data Committee.,NA,191.0,Danone Nutricia Research
+NCT00702780,COMPLETED,,NA,74.0,Seoul National University Hospital
+NCT03802162,COMPLETED,,PHASE1,60.0,Chong Kun Dang Pharmaceutical
+NCT02891343,TERMINATED,sponsor decision,NA,6.0,"University Hospital, Lille"
+NCT05292560,COMPLETED,,NA,250.0,University of Twente
+NCT07232459,RECRUITING,,NA,25.0,Tianjin Medical University
+NCT03711825,COMPLETED,,EARLY_PHASE1,8.0,Lyndra Inc.
+NCT04851496,UNKNOWN,,NA,80.0,Novoic Limited
+NCT01994889,COMPLETED,,PHASE3,441.0,Pfizer
+NCT02742597,COMPLETED,,NA,175.0,London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's
+NCT03098459,ACTIVE_NOT_RECRUITING,,NA,432.0,Vanderbilt University Medical Center
+NCT02022943,RECRUITING,,NA,500000.0,Banner Health
+NCT05862935,COMPLETED,,NA,26.0,European University Miguel de Cervantes
+NCT00968097,TERMINATED,Early Phase I study of \[123I\]MNI-340 did not evidence as marker of disease,PHASE1,12.0,Institute for Neurodegenerative Disorders
+NCT05200897,UNKNOWN,,NA,60.0,"Saint Vincent's Hospital, Korea"
+NCT04730635,COMPLETED,,PHASE1,44.0,Merck Sharp & Dohme LLC
+NCT05052450,COMPLETED,,NA,1000.0,Gulhane Training and Research Hospital
+NCT02488720,COMPLETED,,NA,538.0,University of Southern California
+NCT06936514,ENROLLING_BY_INVITATION,,NA,45.0,Oriental Neurosurgery Evidence-Based-Study Team
+NCT06544616,ACTIVE_NOT_RECRUITING,,PHASE2,60.0,"Janssen Pharmaceutica N.V., Belgium"
+NCT03283449,COMPLETED,,PHASE1,70.0,University of Chicago
+NCT06586606,COMPLETED,,PHASE1,12.0,Merck Sharp & Dohme LLC
+NCT00329706,COMPLETED,,NA,710.0,"University of California, Los Angeles"
+NCT02695004,COMPLETED,,PHASE1,44.0,"Dongkook Pharmaceutical Co., Ltd."
+NCT01119638,COMPLETED,,PHASE4,40.0,Abarbanel Mental Health Center
+NCT00294307,COMPLETED,,NA,814.0,University of Pennsylvania
+NCT07138677,COMPLETED,,NA,40.0,Anhui Medical University
+NCT02279511,COMPLETED,,PHASE2,20.0,Sara Varea
+NCT06186167,UNKNOWN,,NA,100.0,Midwest Heart & Vascular Specialists
+NCT04270175,ACTIVE_NOT_RECRUITING,,PHASE2,15.0,Weill Medical College of Cornell University
+NCT04516057,RECRUITING,,PHASE3,112.0,Sunnybrook Health Sciences Centre
+NCT03360019,COMPLETED,,NA,13.0,University of Florida
+NCT05997030,RECRUITING,,NA,15.0,Ali Rezai
+NCT04413344,COMPLETED,,PHASE1;PHASE2,8.0,Kyoto University
+NCT03864965,COMPLETED,,NA,38.0,University of Florida
+NCT00549601,COMPLETED,,PHASE4,142.0,Novartis
+NCT02004392,TERMINATED,Study has been suspended due to clinical hold.,PHASE3,348.0,FORUM Pharmaceuticals Inc
+NCT01297036,COMPLETED,,PHASE1,22.0,Korea University Anam Hospital
+NCT01900665,TERMINATED,Solanezumab did not meet the study's primary endpoint.,PHASE3,2129.0,Eli Lilly and Company
+NCT06557863,COMPLETED,,NA,80.0,Northwell Health
+NCT06709014,ACTIVE_NOT_RECRUITING,,PHASE3,861.0,Annovis Bio Inc.
+NCT04745104,COMPLETED,,PHASE1,50.0,Atridia Pty Ltd.
+NCT03720548,COMPLETED,,PHASE1,36.0,Eli Lilly and Company
+NCT04938648,COMPLETED,,NA,138.0,Johns Hopkins University
+NCT03638284,COMPLETED,,NA,13.0,Centre for Addiction and Mental Health
+NCT03082755,RECRUITING,,PHASE4,156.0,University of Texas at Austin
+NCT02530255,COMPLETED,,NA,48.0,Chippewa Valley Eye Clinic
+NCT06993285,NOT_YET_RECRUITING,,NA,9.0,"Central Hospital, Nancy, France"
+NCT05282550,RECRUITING,,PHASE2,100.0,Johns Hopkins University
+NCT05186090,COMPLETED,,NA,90.0,Universidad de Granada
+NCT00216515,COMPLETED,,PHASE4,102.0,"Janssen Korea, Ltd., Korea"
+NCT00031018,UNKNOWN,,PHASE2,,National Center for Research Resources (NCRR)
+NCT04250376,UNKNOWN,,NA,100.0,Neurological Associates of West Los Angeles
+NCT02271685,COMPLETED,,NA,600.0,Carnegie Mellon University
+NCT00607308,COMPLETED,,PHASE1,20.0,Pfizer
+NCT00857415,COMPLETED,,PHASE3,226.0,Avid Radiopharmaceuticals
+NCT01128725,UNKNOWN,,NA,100.0,Centre Hospitalier Universitaire de Nice
+NCT02654574,COMPLETED,,NA,299.0,Hospices Civils de Lyon
+NCT00628017,COMPLETED,,NA,46.0,"Taipei City Psychiatric Center, Taiwan"
+NCT07827768,NOT_YET_RECRUITING,,PHASE2,160.0,Institute for Molecular Medicine
+NCT05443308,UNKNOWN,,NA,50.0,Bispebjerg Hospital
+NCT01054976,COMPLETED,,PHASE4,99.0,"Janssen Korea, Ltd., Korea"
+NCT00544791,UNKNOWN,,PHASE2,50.0,Assaf-Harofeh Medical Center
+NCT00645190,COMPLETED,,PHASE3,215.0,Xian-Janssen Pharmaceutical Ltd.
+NCT06619613,RECRUITING,,PHASE1,48.0,Keymed Biosciences Co.Ltd
+NCT05741060,ACTIVE_NOT_RECRUITING,,PHASE2,369.0,Akira Sekikawa
+NCT00495417,COMPLETED,,PHASE1,24.0,Affiris AG
+NCT04820335,COMPLETED,,NA,68.0,University of Delaware
+NCT03100617,COMPLETED,,NA,6.0,"University of California, Davis"
+NCT05267535,TERMINATED,Treatment with 20 mg piromelatine did not demonstrate efficacy over treatment with placebo based on analysis with the ADAS-Cog 14 subscale and with other cognitive and neuropsychiatric parameters.,PHASE2;PHASE3,216.0,Neurim Pharmaceuticals Ltd.
+NCT02921776,COMPLETED,,NA,147.0,Ohio State University
+NCT01095718,UNKNOWN,,NA,300.0,Department of Clinical Research and Innovation
+NCT02489110,COMPLETED,,NA,150.0,"Photozig, Inc."
+NCT06242574,WITHDRAWN,Submission to EC abandonned,NA,0.0,Centre Hospitalier Universitaire de Nice
+NCT05909189,ACTIVE_NOT_RECRUITING,,NA,120.0,University of Utah
+NCT05383118,COMPLETED,,NA,536.0,McMaster University
+NCT02750982,COMPLETED,,NA,24.0,"Brown, Theodore R., M.D., MPH"
+NCT00417482,COMPLETED,,PHASE4,180.0,New York State Psychiatric Institute
+NCT03149380,WITHDRAWN,PI withdrawn,NA,0.0,Weill Medical College of Cornell University
+NCT05891496,COMPLETED,,PHASE3,23.0,Novo Nordisk A/S
+NCT07159542,NOT_YET_RECRUITING,,NA,90.0,"University Hospital, Caen"
+NCT01738386,TERMINATED,,NA,16.0,National Human Genome Research Institute (NHGRI)
+NCT04042532,COMPLETED,,NA,30.0,Chang Gung Memorial Hospital
+NCT00870311,COMPLETED,,PHASE4,28.0,Wayne State University
+NCT02585232,COMPLETED,,NA,86.0,VA Office of Research and Development
+NCT07212699,RECRUITING,,NA,1250.0,Technical University of Munich
+NCT05002699,UNKNOWN,,NA,120.0,University of British Columbia
+NCT06058234,RECRUITING,,NA,8680.0,Centers for Medicare and Medicaid Services/ Coverage and Analysis Group
+NCT04542109,COMPLETED,,NA,30.0,Oregon Health and Science University
+NCT06147999,RECRUITING,,NA,80.0,First Institute of All Medicines
+NCT05246332,COMPLETED,,NA,22.0,Chang Gung Memorial Hospital
+NCT02162264,COMPLETED,,NA,8662.0,"Eisai Co., Ltd."
+NCT03790709,COMPLETED,,PHASE2;PHASE3,509.0,Anavex Life Sciences Corp.
+NCT05904132,RECRUITING,,NA,70.0,Massachusetts General Hospital
+NCT04555616,COMPLETED,,NA,30.0,Elizabeth K Rhodus
+NCT06869135,RECRUITING,,NA,242.0,Fondazione Don Carlo Gnocchi ETS
+NCT06160908,ACTIVE_NOT_RECRUITING,,NA,38.0,"Xuanwu Hospital, Beijing"
