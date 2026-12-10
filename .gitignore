@@ -10,3 +10,5 @@ pyvenv.cfg
 structures/
 # keys - never commit
 .env
+# Module 5 cached MyVariant data (re-created by the notebook)
+module5_variants/data/
