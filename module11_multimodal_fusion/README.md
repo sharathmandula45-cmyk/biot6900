@@ -4,8 +4,8 @@
 **Course:** BIOT 6900 · AI-Powered Biotech Workflows · Computational Lab 11 (Notebook 3) · Fall 2026
 **Target:** 5-year survival (`survival`)
 
-> **Data source:** synthetic TCGA-shaped stand-in. The instructor bundle `data/brca_multimodal.npz` was not
-> available, so `load_cohort()` fell back to the stand-in. These numbers show the pipeline works, but they are **not real TCGA-BRCA results**.
+> **Data source:** synthetic TCGA-shaped stand-in. The real TCGA-BRCA bundle `data/brca_multimodal.npz` was not
+> provided on Canvas, so `load_cohort()` used the notebook's synthetic stand-in. These numbers show the pipeline works, but they are **not real TCGA-BRCA results**.
 
 ## Files
 | File | What it is |
@@ -30,9 +30,9 @@
 
 - **Matched cohort:** 616 of 950 patients (65%). All 334 dropped patients lack imaging.
 - **Best model:** early fusion (highest mean AUC over 5 splits), used for the subgroup analysis.
-- **Weakest subgroup:** stage 2 (AUC 0.706, n = 41). Her2 (n = 25) is flagged as too small to trust.
+- **Weakest subgroup:** stage 2 (AUC 0.706, n = 41). Her2 (n = 25) and LumB (n = 39) are flagged "small, read with caution" (rule: n < 25 is skipped, 25–39 is flagged; none were skipped).
 - **No slide:** late 0.700 → 0.667, early 0.843 → 0.753 (imputed), genomics + clinical fallback 0.744.
 
 ## Reproducing
 `Kernel → Restart & Run All` (about 30 s on a laptop CPU). Requirements: numpy, pandas, scikit-learn, matplotlib.
-The submitted run used numpy 2.5.5, pandas 3.1.2 and scikit-learn 1.9.1.
+The saved run used numpy 2.5.5, pandas 2.3.3 and scikit-learn 1.10.0.
