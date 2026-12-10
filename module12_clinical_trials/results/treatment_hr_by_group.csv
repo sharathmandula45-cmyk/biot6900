@@ -1,0 +1,4 @@
+group,n,events,treatment HR,95% CI
+low,300,65,0.74,0.45-1.22
+intermediate,300,98,0.67,0.44-1.00
+high,300,126,1.02,0.71-1.45
