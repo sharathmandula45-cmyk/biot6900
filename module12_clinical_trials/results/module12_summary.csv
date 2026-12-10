@@ -3,20 +3,20 @@ disease,Alzheimer's disease (amyloid-positive MCI)
 cohort,SYNTHETIC STAND-IN
 n_patients,900
 n_events,289
-logrank_p_tertiles,4.585202520256401e-08
-HR_per_SD_signature,1.4729505057398669
-c_index,0.6076101012702163
-interaction_HR,1.0444633745874599
-interaction_p,0.7071353274378125
+logrank_p_tertiles,4.59e-08
+HR_per_SD_signature,1.473
+c_index,0.608
+interaction_HR,1.044
+interaction_p,7.07e-01
 design,stratified
 endpoint,time to progression from MCI to AD dementia (CDR global >= 1)
 target_HR,0.75
-events_needed,379.3517295973813
-patients_needed,1354.8276057049331
+events_needed,379.352
+patients_needed,1354.828
 accrual_target,1360
 sites,60
 rate_per_site_month,0.5
-accrual_median_months,45.26542892326755
-accrual_p95_months,50.83935477480818
+accrual_median_months,45.265
+accrual_p95_months,50.839
 sites_for_18mo_p95,165
 ctgov_trials,600

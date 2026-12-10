@@ -1,7 +1,7 @@
-population,scenario,eligible fraction,event rate,HR,events,patients enrolled,patients screened
-all amyloid+ MCI (all-comers),not predictive (as observed),1.0,0.4,0.75,379,1189,1189
-all amyloid+ MCI (all-comers),if predictive (hypothetical),1.0,0.4,0.75,379,1189,1189
-intermediate + high tertile,not predictive (as observed),0.67,0.47,0.75,379,1002,1503
-intermediate + high tertile,if predictive (hypothetical),0.67,0.47,0.7,247,652,978
-high tertile only,not predictive (as observed),0.33,0.55,0.75,379,869,2608
-high tertile only,if predictive (hypothetical),0.33,0.55,0.62,137,315,945
+population,scenario,eligible fraction,KM event rate,planning event rate,HR,events,patients enrolled,patients screened
+all amyloid+ MCI (all-comers),not predictive (as observed),1.0,0.4,0.35,0.75,379,1355,1355
+all amyloid+ MCI (all-comers),if predictive (hypothetical),1.0,0.4,0.35,0.75,379,1355,1355
+intermediate + high tertile,not predictive (as observed),0.67,0.47,0.42,0.75,379,1142,1713
+intermediate + high tertile,if predictive (hypothetical),0.67,0.47,0.42,0.7,247,743,1115
+high tertile only,not predictive (as observed),0.33,0.55,0.48,0.75,379,991,2973
+high tertile only,if predictive (hypothetical),0.33,0.55,0.48,0.62,137,359,1077
