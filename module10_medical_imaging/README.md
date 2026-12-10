@@ -15,9 +15,9 @@ I fine-tuned a pretrained DenseNet121 to classify colorectal tumour vs. normal t
 |---|---|
 | `BIOT6900_Module10_Graded.ipynb` | Graded notebook, Parts A–D, fully executed |
 | `BIOT6900_Module10_Report.pdf` | Part E: 4-page report (confounder, evidence, verdict, deployment & trust, APA references) |
-| `figures/` | All figures saved by the notebook (confusion matrix, Grad-CAM/occlusion maps, scanner tag, Part D heatmaps) |
+| `figures/` | All figures saved by the notebook (confusion matrix, Grad-CAM/occlusion maps, scanner tag, Part D heatmaps, reliance-battery chart = report Figure 2) |
 | `results/module10_results.csv` | Every number quoted in the report |
-| `data/` | `pathmnist_tumour_vs_normal_subset.npz` (provided on Canvas; ~70 MB) |
+| `data/` | `pathmnist_tumour_vs_normal_subset.npz` (provided on Canvas; ~18 MB). Not in the repo (git-ignored), put your own copy here |
 | `README.md` | This file |
 
 ---
