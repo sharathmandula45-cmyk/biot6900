@@ -1,5 +1,6 @@
 # Module 9 — Clinical NLP on My Own Disease (Computational Lab 9)
 
+**Student:** Sharath Mandula
 **Course:** BIOT 6900 · AI-Powered Biotech Workflows · Fall 2026
 **Notebook:** `BIOT6900_Module9_Notebook3_Graded.ipynb`
 **Disease:** Severe acute pancreatitis (SAP) in the ICU, outcome = in-hospital mortality

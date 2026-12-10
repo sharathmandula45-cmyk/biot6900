@@ -6,8 +6,8 @@ folders are named differently.
 import pandas as pd, os
 
 SRC = {   # where each earlier-module file lives (relative to this folder)
-    "targets":   "../module2_multiomics/targets_ad.csv",
-    "gwas":      "../module2_multiomics/ad_gwas.tsv",
+    "targets":   "../module2_multiomics/targets_ad_all_genes.csv",
+    "gwas":      "../module2_multiomics/data/ad_gwas.tsv",
     "w3":        "../module3_plm/targets_ad_w3.csv",
     "proteome":  "../module3_plm/data/proteome.tsv",
     "anchors":   "../module3_plm/data/anchor_variants.tsv",
@@ -18,7 +18,7 @@ SRC = {   # where each earlier-module file lives (relative to this folder)
     "meta":      "../module6_prs/data/meta.csv",
 }
 os.makedirs("data", exist_ok=True)
-tgt = pd.read_csv(SRC["targets"])
+tgt = pd.read_csv(SRC["targets"]).drop(columns="rank", errors="ignore")   # full 1,139-gene table, already sorted by score
 gw  = pd.read_csv(SRC["gwas"], sep="\t", low_memory=False)
 pgs = pd.read_csv(SRC["pgs"])
 
