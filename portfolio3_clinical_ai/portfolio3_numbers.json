@@ -1,0 +1,241 @@
+{
+ "auc": {
+  "genomics-only": 0.667,
+  "imaging-only": 0.599,
+  "clinical-only": 0.559,
+  "late": 0.7,
+  "early": 0.843,
+  "joint": 0.847
+ },
+ "calibration": {
+  "slope": 0.32,
+  "intercept": 0.0,
+  "brier": 0.176,
+  "brier_baseline": 0.25,
+  "share_extreme": 0.632,
+  "bins": [
+   {
+    "b": 0,
+    "pred": 0.001,
+    "obs": 0.081,
+    "n": 37
+   },
+   {
+    "b": 1,
+    "pred": 0.033,
+    "obs": 0.216,
+    "n": 37
+   },
+   {
+    "b": 2,
+    "pred": 0.44,
+    "obs": 0.514,
+    "n": 37
+   },
+   {
+    "b": 3,
+    "pred": 0.92,
+    "obs": 0.757,
+    "n": 37
+   },
+   {
+    "b": 4,
+    "pred": 0.998,
+    "obs": 0.838,
+    "n": 37
+   }
+  ],
+  "recal_slope": 1.37,
+  "recal_brier": 0.164,
+  "recal_auc": 0.843,
+  "recal_bins": [
+   {
+    "b": 0,
+    "pred": 0.158,
+    "obs": 0.081
+   },
+   {
+    "b": 1,
+    "pred": 0.293,
+    "obs": 0.216
+   },
+   {
+    "b": 2,
+    "pred": 0.479,
+    "obs": 0.514
+   },
+   {
+    "b": 3,
+    "pred": 0.654,
+    "obs": 0.757
+   },
+   {
+    "b": 4,
+    "pred": 0.82,
+    "obs": 0.838
+   }
+  ],
+  "oof_auc_train": 0.785
+ },
+ "modality_importance": {
+  "genomics": [
+   0.211,
+   0.032
+  ],
+  "imaging": [
+   0.164,
+   0.034
+  ],
+  "clinical": [
+   0.036,
+   0.01
+  ]
+ },
+ "cuts": [
+  0.047,
+  0.885
+ ],
+ "strata": [
+  {
+   "stratum": "low",
+   "n": 64,
+   "deaths": 9,
+   "rate": 0.141,
+   "lo": 0.076,
+   "hi": 0.246
+  },
+  {
+   "stratum": "intermediate",
+   "n": 58,
+   "deaths": 30,
+   "rate": 0.517,
+   "lo": 0.392,
+   "hi": 0.641
+  },
+  {
+   "stratum": "high",
+   "n": 63,
+   "deaths": 50,
+   "rate": 0.794,
+   "lo": 0.678,
+   "hi": 0.875
+  }
+ ],
+ "strata_by_subtype_rate": {
+  "low": {
+   "Basal": 0.4,
+   "Her2": 0.0,
+   "LumA": 0.13,
+   "LumB": 0.06
+  },
+  "intermediate": {
+   "Basal": 0.61,
+   "Her2": 0.5,
+   "LumA": 0.5,
+   "LumB": 0.38
+  },
+  "high": {
+   "Basal": 0.87,
+   "Her2": 0.8,
+   "LumA": 0.74,
+   "LumB": 0.8
+  }
+ },
+ "strata_by_subtype_n": {
+  "low": {
+   "Basal": 10,
+   "Her2": 7,
+   "LumA": 31,
+   "LumB": 16
+  },
+  "intermediate": {
+   "Basal": 18,
+   "Her2": 8,
+   "LumA": 24,
+   "LumB": 8
+  },
+  "high": {
+   "Basal": 15,
+   "Her2": 10,
+   "LumA": 23,
+   "LumB": 15
+  }
+ },
+ "trial": [
+  {
+   "population": "all-comers",
+   "eligible": 1.0,
+   "event_rate": 0.481,
+   "events": 379.352,
+   "enrolled": 876.156,
+   "screened": 876.156
+  },
+  {
+   "population": "intermediate + high",
+   "eligible": 0.654,
+   "event_rate": 0.661,
+   "events": 379.352,
+   "enrolled": 637.522,
+   "screened": 974.723
+  },
+  {
+   "population": "high only",
+   "eligible": 0.341,
+   "event_rate": 0.794,
+   "events": 379.352,
+   "enrolled": 531.092,
+   "screened": 1559.557
+  }
+ ],
+ "lab11_missing": [
+  {
+   "strategy": "late fusion",
+   "full data AUC": 0.7,
+   "no-imaging AUC": 0.667,
+   "how it handles the missing slide": "drops imaging's vote",
+   "change": -0.033
+  },
+  {
+   "strategy": "early fusion",
+   "full data AUC": 0.843,
+   "no-imaging AUC": 0.753,
+   "how it handles the missing slide": "imputes the train-mean embedding",
+   "change": -0.09
+  },
+  {
+   "strategy": "early fusion, G+C fallback model",
+   "full data AUC": NaN,
+   "no-imaging AUC": 0.744,
+   "how it handles the missing slide": "separate model trained without imaging",
+   "change": NaN
+  }
+ ],
+ "lab11_splits": {
+  "genomics-only": {
+   "mean": 0.695,
+   "std": 0.052
+  },
+  "imaging-only": {
+   "mean": 0.603,
+   "std": 0.006
+  },
+  "clinical-only": {
+   "mean": 0.541,
+   "std": 0.052
+  },
+  "late": {
+   "mean": 0.707,
+   "std": 0.024
+  },
+  "early": {
+   "mean": 0.837,
+   "std": 0.029
+  },
+  "joint": {
+   "mean": 0.827,
+   "std": 0.023
+  }
+ },
+ "test_n": 185,
+ "test_deaths": 89
+}
