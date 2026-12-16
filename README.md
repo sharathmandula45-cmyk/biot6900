@@ -23,6 +23,7 @@ Each module folder has its own README with the data used, how to run it, and any
 | P1 | [portfolio1_target_discovery](portfolio1_target_discovery) | Portfolio 1: multi-omics target discovery package for Alzheimer's |
 | P2 | [portfolio2_precision_medicine](portfolio2_precision_medicine) | Portfolio 2: precision-medicine case for SAMHD1 and APOE in Alzheimer's (variant to cell type) |
 | P3 | [portfolio3_clinical_ai](portfolio3_clinical_ai) | Portfolio 3: multimodal risk model for 5-year survival in breast cancer, framed for trial enrolment (Labs 9–12) |
+| Capstone | [capstone project](capstone%20project) | Capstone (Option 3): single-cell atlas of Alzheimer’s disease, donor-level pseudobulk of SEA-AD microglia testing whether my targets change with AD pathology |
 
 ## Notes
 - Where real data was not available (Modules 9, 11 and the Module 12 cohort), the notebooks use a **synthetic stand-in**. This is labelled clearly in the code, the README and the report of that module.
