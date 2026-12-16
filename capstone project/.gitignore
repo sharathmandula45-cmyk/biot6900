@@ -3,3 +3,7 @@ data/*.h5ad
 *.h5ad
 .ipynb_checkpoints/
 __pycache__/
+*.part
+data/atlas/
+data/dlpfc/
+.venv/

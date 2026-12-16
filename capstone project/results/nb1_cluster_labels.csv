@@ -1,0 +1,20 @@
+leiden,my_label,score_margin,n_nuclei,top_expert_label,pct_top_expert
+0,Microglia,0.67,2455,Microglia,99.8
+1,OPC,0.576,23,Microglia,100.0
+2,Microglia,0.039,47,Microglia,97.9
+3,Endothelial,2.869,1519,Endothelial,99.3
+4,Astrocyte,1.527,2035,Astrocyte,99.9
+5,Astrocyte,0.719,488,Astrocyte,99.8
+6,Oligodendrocyte,2.605,1199,Oligodendrocyte,99.9
+7,Oligodendrocyte,2.304,1315,Oligodendrocyte,99.3
+8,OPC,1.492,1362,OPC,100.0
+9,OPC,1.41,1155,OPC,100.0
+10,VLMC,0.734,1023,VLMC,99.8
+11,VLMC,0.768,1239,VLMC,100.0
+12,Excitatory neuron,0.486,1711,Excitatory neuron,99.9
+13,Excitatory neuron,0.843,2463,Excitatory neuron,100.0
+14,Excitatory neuron,0.379,2445,Excitatory neuron,100.0
+15,Excitatory neuron,0.39,2444,Excitatory neuron,100.0
+16,Inhibitory neuron,0.6,2491,Inhibitory neuron,100.0
+17,Inhibitory neuron,0.897,523,Inhibitory neuron,100.0
+18,Inhibitory neuron,0.635,1969,Inhibitory neuron,100.0

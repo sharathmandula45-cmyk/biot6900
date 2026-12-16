@@ -1,0 +1,8 @@
+,top_cell_type,top_CPM,second_cell_type,fold_top_vs_second,tau
+SAMHD1,Microglia,243.3,OPC,1.74,0.314
+APOE,Microglia,442.8,Astrocyte,1.87,0.521
+CLU,Astrocyte,982.0,Endothelial,5.59,0.303
+ASAP1,Endothelial,1108.0,OPC,1.37,0.158
+CACNG8,Inhibitory neuron,142.4,Excitatory neuron,1.38,0.41
+TREM2,Microglia,44.0,Endothelial,54.51,0.957
+GFAP,Astrocyte,719.5,OPC,24.62,0.608

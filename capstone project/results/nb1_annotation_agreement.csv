@@ -1,0 +1,10 @@
+,pct_agree,n_nuclei,ARI_overall
+Astrocyte,100.0,2520.0,0.997
+Endothelial,99.9,1510.0,0.997
+Excitatory neuron,99.9,9070.0,0.997
+Inhibitory neuron,100.0,4985.0,0.997
+Microglia,99.0,2520.0,0.997
+OPC,99.9,2520.0,0.997
+Oligodendrocyte,100.0,2504.0,0.997
+VLMC,99.3,2277.0,0.997
+ALL,99.8,27906.0,0.997

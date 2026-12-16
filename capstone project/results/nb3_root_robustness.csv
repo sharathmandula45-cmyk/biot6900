@@ -1,0 +1,14 @@
+version,donor_rho_vs_ADNC,donor_p_vs_ADNC,pct_donors_APOE_up
+"consensus, all 40 starts (main)",0.232,0.033612508187079435,96.4
+"consensus, even starts (half A)",0.229,0.03652623603077228,86.9
+"consensus, odd starts (half B)",0.241,0.026966213718280597,97.6
+"single start, rank 0",0.373,0.00048382454423814505,97.6
+"single start, rank 1",0.156,0.15648025578534525,2.4
+"single start, rank 2",0.442,2.5370416644609214e-05,97.6
+"single start, rank 3",0.36,0.0007793817543579787,97.6
+"single start, rank 4",0.203,0.06469878058361071,10.7
+"single start, rank 5",0.231,0.03481743794551277,70.2
+"single start, rank 6",0.223,0.04142890451262513,54.8
+"single start, rank 7",0.089,0.4209446074318951,97.6
+"single start, rank 8",-0.082,0.4594257255566095,94.0
+"single start, rank 9",0.285,0.008581548035999085,97.6
