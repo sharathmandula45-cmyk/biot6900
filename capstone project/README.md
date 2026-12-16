@@ -36,20 +36,20 @@ python -m venv .venv
 pip install -r requirements.txt   # all versions pinned
 
 python scripts/download_data.py            # all files (~9 GB); or: microglia | atlas | dlpfc
-python scripts/run_all.py                  # executes notebooks 03 → 04 → 05 → 06 in place
-# or one at a time:  python scripts/run_all.py 04   /   jupyter lab notebooks/04_ad_vs_control.ipynb
+python scripts/run_all.py                  # executes notebooks 01 → 02 → 03 → 04 in place
+# or one at a time:  python scripts/run_all.py 02   /   jupyter lab notebooks/02_ad_vs_control.ipynb
 ```
 
-Run order matters: Notebook 3 (`05_…`) reads the pseudobulk table written by Notebook 2 (`04_…`); Notebook 4 (`06_…`) compares against Notebook 2's results. Notebook 1 (`03_…`) is independent. Every random step uses seed 0. Rough run times on an 8–16 GB laptop: Notebook 1 about 5 min, Notebook 2 about 3 min, Notebook 3 about 10 min, Notebook 4 about 4 min. Files are opened lazily (`backed='r'`) and sampled per donor, so memory stays under about 3 GB.
+Run order matters: Notebook 3 (`03_…`) reads the pseudobulk table written by Notebook 2 (`02_…`); Notebook 4 (`04_…`) compares against Notebook 2's results. Notebook 1 (`03_…`) is independent. Every random step uses seed 0. Rough run times on an 8–16 GB laptop: Notebook 1 about 5 min, Notebook 2 about 3 min, Notebook 3 about 10 min, Notebook 4 about 4 min. Files are opened lazily (`backed='r'`) and sampled per donor, so memory stays under about 3 GB.
 
 ## Notebooks
 
 | Notebook | File | What it does |
 |---|---|---|
-| 1 – Cell-type atlas | `notebooks/03_cell_type_atlas.ipynb` | 30 nuclei per donor from each of 12 MTG files (27,906 nuclei, 84 donors). Own clustering (HVG → PCA → Leiden) and marker-based annotation, checked against SEA-AD expert labels; target expression and specificity (tau) per cell type; per-donor ADNC trend for every target in every cell type (BH FDR); astrocyte subtype check for the GFAP control |
-| 2 – AD vs control in microglia | `notebooks/04_ad_vs_control.ipynb` | Donor-level pseudobulk (300 nuclei per donor): High vs Not AD, ADNC trend, sex/age-adjusted model, pseudoprogression; TREM2 check; perivascular macrophage (PVM) removal by markers; subtype composition and within-subtype tests |
-| 3 – Microglia trajectory | `notebooks/05_microglia_trajectory.ipynb` | Removes non-microglia by markers; diffusion pseudotime on SEA-AD's scVI embedding averaged over 40 homeostatic start cells; checks against known biology; per-donor disease test; within-donor target trends along the path |
-| 4 – Replication in DLPFC | `notebooks/06_replication_dlpfc.ipynb` | Re-runs the Notebook 2 analysis unchanged on DLPFC microglia from the same donors and compares region by region |
+| 1 – Cell-type atlas | `notebooks/01_cell_type_atlas.ipynb` | 30 nuclei per donor from each of 12 MTG files (27,906 nuclei, 84 donors). Own clustering (HVG → PCA → Leiden) and marker-based annotation, checked against SEA-AD expert labels; target expression and specificity (tau) per cell type; per-donor ADNC trend for every target in every cell type (BH FDR); astrocyte subtype check for the GFAP control |
+| 2 – AD vs control in microglia | `notebooks/02_ad_vs_control.ipynb` | Donor-level pseudobulk (300 nuclei per donor): High vs Not AD, ADNC trend, sex/age-adjusted model, pseudoprogression; TREM2 check; perivascular macrophage (PVM) removal by markers; subtype composition and within-subtype tests |
+| 3 – Microglia trajectory | `notebooks/03_microglia_trajectory.ipynb` | Removes non-microglia by markers; diffusion pseudotime on SEA-AD's scVI embedding averaged over 40 homeostatic start cells; checks against known biology; per-donor disease test; within-donor target trends along the path |
+| 4 – Replication in DLPFC | `notebooks/04_replication_dlpfc.ipynb` | Re-runs the Notebook 2 analysis unchanged on DLPFC microglia from the same donors and compares region by region |
 
 ## Outputs
 
