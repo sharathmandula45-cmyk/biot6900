@@ -1,0 +1,5 @@
+# Large data files: download them (see data/README.md), never commit them
+data/*.h5ad
+*.h5ad
+.ipynb_checkpoints/
+__pycache__/
