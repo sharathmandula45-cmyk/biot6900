@@ -69,7 +69,7 @@ All four are in `notebooks/`.
 | `figures/nb3_*` | UMAP by pseudotime, supertypes along the path, donor validation, targets along the path |
 | `figures/nb4_replication.png` | MTG vs DLPFC effect sizes and DAM-like subtype expansion in both regions |
 | `scripts/download_data.py`, `scripts/run_all.py` | Data download and end-to-end execution |
-| `docs/` | Project plan and assignment brief |
+| `docs/QA_prep.md`, `docs/speaker_notes.md` | Q&A preparation and speaker notes for the talk |
 
 ## Main results
 
