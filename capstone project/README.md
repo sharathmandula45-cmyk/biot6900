@@ -4,8 +4,7 @@ BIOT 6900 Capstone, Option 3 (Single-Cell Atlas for Disease Understanding)
 
 ## Deliverables
 
-- **Report (10 pages):** [`report/Capstone_Report.pdf`](report/Capstone_Report.pdf) (Word version alongside)
-- **Q&A preparation:** [`docs/QA_prep.md`](docs/QA_prep.md)
+- **Report (10 pages):** [`report/Capstone_Report.pdf`](report/Capstone_Report.pdf) - **Q&A preparation:** [`docs/QA_prep.md`](docs/QA_prep.md)
 - **Slides (8, 7-minute talk):** [`slides/Capstone_Slides.pdf`](slides/Capstone_Slides.pdf); speaker notes in [`docs/speaker_notes.md`](docs/speaker_notes.md)
 
 ## Question
